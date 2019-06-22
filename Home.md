@@ -1,4 +1,4 @@
-	
+![](https://github.com/OscarCamposIbarra/calculo-de-superficie-y-azimut-por-coordenadas/blob/89ab45124093e9928d11b22393453c1454191d27/git/programaci%C3%B3n.jpg?raw=true)	
 
 
 
@@ -31,20 +31,22 @@ En la primera parte de nuestro trabajo importé lo necesario para que mi program
 Math es para que se puedan realizar operaciones y tkinter es para que se puedan hacer ventanas. 
 Después creamos la primera ventana, que dicha ventana es la ventana padre, que contendrá los demás cálculos.
 
-`import math`
-`import tkinter as tk`
-`from tkinter import *`
+<pre><code>import math
+import tkinter as tk
+from tkinter import *</code></pre>
+
 
 
 Math es para que se puedan realizar operaciones y tkinter es para que se puedan hacer ventanas. 
 Después creamos la primera ventana, que dicha ventana es la ventana padre, que contendrá los demás cálculos.
 
-`ventana=tk.Tk()`
-`ventana.title("Ventana bien padre")`
-`ventana.geometry('380x300+500+200')`
-`ventana.configure(background='dark turquoise')`
-`l1=tk.Label(ventana,text="Escoja lo que desee calcular",bg="light blue", fg="black")`
-`l1.pack(padx=5, pady=5,ipadx=5, ipady=5)`
+<pre><code>ventana=tk.Tk()
+ventana.title("Ventana bien padre")
+ventana.geometry('380x300+500+200')
+ventana.configure(background='dark turquoise')
+l1=tk.Label(ventana,text="Escoja lo que desee calcular",bg="light blue", fg="black")
+l1.pack(padx=5, pady=5,ipadx=5, ipady=5)
+</code></pre>
 
 Esta ventana tiene parámetros que yo le ingresé a mi gusto.
 En esa misma ventana le agregamos cuatro botones que serán los que dirijan a los 3 cálculos y el último es un botón de salir.
@@ -443,11 +445,7 @@ Al momento de ingresarle los datos de a, b y c, se resolverá la fórmula del se
 El programa realiza Distancias y Coordenadas, las cuales, en cada una de estas, en las coordenadas maneja “x y y” para esto se manejarán en columnas para su desarrollo del programa ya que este lo ara automáticamente te dará los resultados que tu adquieras, para esto se utilizarán las proyecciones corregidas ya que estamos trabajando con eso.
 Primero lo que realizara el programa es pedirte las coordenadas arbitrarias y dos más para así poder trabajar, además cuando las des, el programa compilara en la cual te dará el azimut y distancias.
 
-imagen
-
 Con base de estas coordenadas realizamos las fórmulas de distancia y azimut.
-
-imagen
 
 Este programa realizado es de gran utilidad para las personas que trabajan en el área de ingenieros u otras carreras ya que es fácil de utilizar, además es eficiente y también es una de las cosas de las cuales los ing.
 Topógrafos la ocupan para un mejoramiento. Este programa maneja con Python para su mejoramiento ya establecido, el Python que utilizamos corre en Windows.
@@ -456,24 +454,25 @@ Topógrafos la ocupan para un mejoramiento. Este programa maneja con Python para
 En programa se compila correctamente y hace lo que escribimos desde un inicio, y lo muestra de una manera sencilla y entendible, para cuando el usuario lo ejecute logre saber qué hacer.
 La primera ventana se muestra al momento de correrlo, y se muestran los 4 botones: el primero es de superficie, el segundo es de distancia, el tercero es de azimut y por ultimo le agregué un botón de salir.
 
-imagen
+![](https://github.com/OscarCamposIbarra/calculo-de-superficie-y-azimut-por-coordenadas/blob/89ab45124093e9928d11b22393453c1454191d27/git/pro.png?raw=true)
 
 Al cliquear el botón de “Salir”, automáticamente se cerrará el programa.
 Al cliquear el botón de “superficie”, se abrirá la ventana correspondiente y el usuario podrá ingresar los datos deseados y al cliquear ingresar, te dará el resultado:
 
-imagen
+![](https://github.com/OscarCamposIbarra/calculo-de-superficie-y-azimut-por-coordenadas/blob/89ab45124093e9928d11b22393453c1454191d27/git/sup.png?raw=true)
 
 Al hacer clic en “Distancia”, el usuario podrá ingresar los datos correspondientes y al cliquear ingresar, te dará el resultado:
 
-imagen
+![](https://github.com/OscarCamposIbarra/calculo-de-superficie-y-azimut-por-coordenadas/blob/89ab45124093e9928d11b22393453c1454191d27/git/dis.png?raw=true)
 
 Al hacer clic en “Azimut”, podrás ingresar los datos y al cliquear ingresar, te dará el resultado:
 
-imagen
+![](https://github.com/OscarCamposIbarra/calculo-de-superficie-y-azimut-por-coordenadas/blob/89ab45124093e9928d11b22393453c1454191d27/git/azi.png?raw=true)
+
 
 A todos las ventanas con título “Ventana bien padre” le agregué un botón de borrar, lo que hace este botón es borrar todo el contenido que esté en las cajas de texto, para que así pueda el usuario ingresar más datos.
 
-imagen
+![](https://github.com/OscarCamposIbarra/calculo-de-superficie-y-azimut-por-coordenadas/blob/89ab45124093e9928d11b22393453c1454191d27/git/botonborrar.png?raw=true)
 
 Aunque al principio de este apartado escribí que el programa había quedado como nosotros quisimos, cabe decir que hubo algo que nos hubiera gustado agregar pero no encontramos cómo hacerlo. Queríamos agregar un botón en las ventanas hijas, las que llevan como título “Ventana bien padre”, dicho botón tenía que regresarnos a la ventana madre, para que desde la ventana madre se salieran del programa. 
 

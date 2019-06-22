@@ -1,8 +1,12 @@
-	# Cálculo de superficies, distancias y azimut de un terreno 
+	
+
+
+
+# Cálculo de superficies, distancias y azimut de un terreno 
 * *** Oscar Campos (1), Edgar Rosales (2), Fernando Carrillo (3)**
 * * Universidad de Colima, Campus Coquimatlán, Facultad de Ingeniería Civil, 28400, ocampos@ucol.mx, edgargabriel_rosales@ucol.mx, luisfernando_carrillo@ucol.mx
 
-1.** Resumen**
+*1. Resumen*
 Programa que pueda obtener la superficie, distancia y azimut con datos reales del usuario.
 
 **Abstract:**
@@ -428,7 +432,13 @@ Para finalizar realizamos la fórmula para obtener el azimut, y posteriormente l
 **3. 	Manejo de datos**
 Al momento de ingresarle los datos de a, b y c, se resolverá la fórmula del semiperímetro y resolviendo eso, se podrá realizar la fórmula de la superficie.
 
- imagen
+(({ 'ingresa el valor de a: 10 '
+    ingresa el valor de b: 10
+    ingresa el valor de c: 10
+    15.0
+   43.30127018922193
+}))
+
 
 El programa realiza Distancias y Coordenadas, las cuales, en cada una de estas, en las coordenadas maneja “x y y” para esto se manejarán en columnas para su desarrollo del programa ya que este lo ara automáticamente te dará los resultados que tu adquieras, para esto se utilizarán las proyecciones corregidas ya que estamos trabajando con eso.
 Primero lo que realizara el programa es pedirte las coordenadas arbitrarias y dos más para así poder trabajar, además cuando las des, el programa compilara en la cual te dará el azimut y distancias.
@@ -475,7 +485,7 @@ Con el siguiente programa me permite obtener varios valores que son útiles para
 **Edgar Gabriel Rosales Figueroa:**
 La realización de este proyecto, en el ámbito personal me ayudo a saber desarrollar un programa con el cual podemos hacer nuestro trabajo de campo más sencillo ya que, nos ahorran tiempo y no es necesario tener que usar una calculadora convencional. El proyecto puede ser desarrollado más afondo para así obtener todos los cálculos necesarios que se necesitan en un levantamiento topográfico, para con el fin de solo ingresar un archivo de datos en ventanas que arroje el programa y el este identifique los datos y realice los cálculos necesario para nuestro levantamiento.
 
-**Luis Fernando Carrillo Cruz: **
+*Luis Fernando Carrillo Cruz:*
 El proyecto salió de la mejor manera posible, me gusta mucho el resultado y pienso que le otorgamos mucha dedicación al programa.
 Mi entendimiento en programación ha mejorado al realizar este proyecto.
 
